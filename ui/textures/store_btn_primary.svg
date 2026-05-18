@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="128" viewBox="0 0 512 128">
+  <rect x="4" y="4" width="504" height="120" rx="18" fill="#236f49" stroke="#ccffde" stroke-width="4"/>
+  <rect x="0" y="104" width="512" height="24" fill="#ccffde" opacity="0.35"/>
+  <text x="256" y="74" fill="#ebfff2" font-size="42" font-family="Arial" text-anchor="middle" font-weight="700">BUY</text>
+</svg>

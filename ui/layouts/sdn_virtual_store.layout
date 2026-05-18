@@ -1,0 +1,121 @@
+PanelWidgetClass SDNStoreRoot {
+ position 0 0
+ size 1 1
+ halign center_ref
+ valign center_ref
+ color 255 255 255 255
+ clipchildren 1
+
+ ImageWidgetClass StoreBackground {
+  position 0.24 0.08
+  size 0.52 0.84
+  color 255 255 255 245
+  image "ui/textures/store_bg_panel.edds"
+  stretch 1
+ }
+
+ TextWidgetClass StoreTitle {
+  position 0.28 0.11
+  size 0.44 0.05
+  text "LOJA VIRTUAL SDN"
+  color 255 207 124 255
+  exacttext 1
+  font "gui/fonts/sdf_Metropolis-Bold_34"
+  halign center
+  valign center
+ }
+
+ TextWidgetClass BalanceLabel {
+  position 0.56 0.17
+  size 0.16 0.04
+  text "SALDO"
+  color 189 204 219 255
+  font "gui/fonts/sdf_Metropolis-SemiBold_26"
+  halign right
+ }
+
+ ImageWidgetClass CoinIcon {
+  position 0.57 0.21
+  size 0.04 0.06
+  image "ui/textures/store_icon_coin.edds"
+  stretch 1
+ }
+
+ TextWidgetClass BalanceValue {
+  position 0.61 0.22
+  size 0.10 0.04
+  text "12500"
+  color 255 230 163 255
+  font "gui/fonts/sdf_Metropolis-Bold_30"
+  halign left
+ }
+
+ GridSpacerWidgetClass ItemsGrid {
+  position 0.28 0.22
+  size 0.26 0.53
+  columns 2
+  rows 3
+  spacing 0.01 0.012
+
+  PanelWidgetClass ItemCard_01 {
+   size 0.12 0.16
+   clipchildren 1
+   color 255 255 255 255
+   ImageWidgetClass ItemCardBg {
+    size 1 1
+    image "ui/textures/store_card_item.edds"
+    stretch 1
+   }
+   TextWidgetClass ItemName {
+    position 0.04 0.02
+    size 0.92 0.15
+    text "PLATE CARRIER"
+    font "gui/fonts/sdf_Metropolis-SemiBold_20"
+    color 208 231 255 255
+    multiline 1
+   }
+   TextWidgetClass ItemPrice {
+    position 0.04 0.86
+    size 0.92 0.10
+    text "$ 2500"
+    font "gui/fonts/sdf_Metropolis-Bold_24"
+    color 255 223 153 255
+    halign right
+   }
+  }
+ }
+
+ ImageWidgetClass BuyButton {
+  position 0.56 0.78
+  size 0.16 0.06
+  image "ui/textures/store_btn_primary.edds"
+  stretch 1
+ }
+
+ TextWidgetClass BuyButtonText {
+  position 0.56 0.78
+  size 0.16 0.06
+  text "COMPRAR"
+  font "gui/fonts/sdf_Metropolis-Bold_28"
+  color 226 255 233 255
+  halign center
+  valign center
+ }
+
+ ImageWidgetClass CloseButton {
+  position 0.56 0.85
+  size 0.16 0.05
+  image "ui/textures/store_btn_secondary.edds"
+  stretch 1
+ }
+
+ TextWidgetClass CloseButtonText {
+  position 0.56 0.85
+  size 0.16 0.05
+  text "FECHAR"
+  font "gui/fonts/sdf_Metropolis-SemiBold_24"
+  color 242 242 242 255
+  halign center
+  valign center
+ }
+}
